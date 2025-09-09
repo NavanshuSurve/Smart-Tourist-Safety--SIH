@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "expo-router";
 import Weather from "./weather";
+import Maps from "./maps";
 import {
   StyleSheet,
   Text,
@@ -101,13 +102,7 @@ export default function Home() {
       <View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}>
         <Text>Home Screen</Text>
 
-        {/* Button to navigate to Maps screen */}
-        <Link href="/maps">
-          <Text style={{ fontSize: 18, color: "blue" }}>Go to Maps</Text>
-        </Link>
-      </View>
-      <View style={styles.container}>
-        <StatusBar barStyle="dark-content" backgroundColor="#f5f5f5" />
+        
 
         {/* Header */}
         <View style={styles.header}>
@@ -137,12 +132,18 @@ export default function Home() {
           showsVerticalScrollIndicator={false}
           contentContainerStyle={styles.scrollContent}
         >
+          <Link href="/maps" asChild>
+            <TouchableOpacity activeOpacity={0.9}>
+              <Maps />
+            </TouchableOpacity>
+          </Link>
+
           {/* Greeting */}
           <Text style={styles.greeting}>Hello, User</Text>
 
           {/* Weather Card */}
           <Weather />
-
+          
           {/* Scam Safe Button */}
           <TouchableOpacity style={styles.scamSafeButton}>
             <Text style={styles.scamSafeText}>Scam Safe</Text>
