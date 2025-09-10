@@ -1,0 +1,149 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rajpur Road",
+        "cost": "high",
+        "popularity": "high",
+        "safety": "safe",
+        "description": "A prime commercial and residential area in Dehradun, known for shopping malls, cafes, restaurants, and nightlife."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [ [78.0422, 30.3451], [78.0522, 30.3451], [78.0522, 30.3351], [78.0422, 30.3351], [78.0422, 30.3451] ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Paltan Bazaar",
+        "cost": "medium",
+        "popularity": "high",
+        "safety": "moderate",
+        "description": "A bustling local marketplace famous for clothing, handicrafts, spices, and authentic street food."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [ [78.0300, 30.3200], [78.0400, 30.3200], [78.0400, 30.3100], [78.0300, 30.3100], [78.0300, 30.3200] ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "ISBT Area",
+        "cost": "low",
+        "popularity": "medium",
+        "safety": "unsafe",
+        "description": "Located near the inter-state bus terminal, this area is convenient for travelers but can be crowded and less safe at night."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [ [78.0250, 30.2950], [78.0350, 30.2950], [78.0350, 30.2850], [78.0250, 30.2850], [78.0250, 30.2950] ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Clock Tower",
+        "cost": "medium",
+        "popularity": "high",
+        "safety": "safe",
+        "description": "The historic center of Dehradun, surrounded by shops, eateries, and government offices; a major city landmark."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [ [78.0360, 30.3170], [78.0380, 30.3170], [78.0380, 30.3150], [78.0360, 30.3150], [78.0360, 30.3170] ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Indira Nagar",
+        "cost": "medium",
+        "popularity": "medium",
+        "safety": "safe",
+        "description": "A peaceful residential neighborhood with local shops, schools, and easy access to nearby commercial areas."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [ [78.0050, 30.3100], [78.0150, 30.3100], [78.0150, 30.3000], [78.0050, 30.3000], [78.0050, 30.3100] ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sahastradhara Road",
+        "cost": "high",
+        "popularity": "medium",
+        "safety": "safe",
+        "description": "A scenic stretch leading to the famous Sahastradhara waterfalls, dotted with cafes, resorts, and residential colonies."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [ [78.0900, 30.3600], [78.1000, 30.3600], [78.1000, 30.3500], [78.0900, 30.3500], [78.0900, 30.3600] ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mussoorie",
+        "cost": "high",
+        "popularity": "very high",
+        "safety": "safe",
+        "description": "A famous hill station near Dehradun, offering breathtaking views, colonial-era architecture, and a cool climate."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [ [78.0670, 30.4610], [78.0870, 30.4610], [78.0870, 30.4410], [78.0670, 30.4410], [78.0670, 30.4610] ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Prem Nagar",
+        "cost": "medium",
+        "popularity": "medium",
+        "safety": "moderate",
+        "description": "A semi-urban locality with a mix of colleges, hostels, and small markets; popular with students due to its affordability."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [ [77.9600, 30.3300], [77.9700, 30.3300], [77.9700, 30.3200], [77.9600, 30.3200], [77.9600, 30.3300] ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dharampur",
+        "cost": "medium",
+        "popularity": "medium",
+        "safety": "safe",
+        "description": "A calm residential and commercial area with easy access to schools, hospitals, and the Haridwar highway."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [ [78.0500, 30.3000], [78.0600, 30.3000], [78.0600, 30.2900], [78.0500, 30.2900], [78.0500, 30.3000] ]
+        ]
+      }
+    }
+  ]
+}

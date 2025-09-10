@@ -99,22 +99,19 @@ export default function Home() {
 
   return (
     <>
-      <View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}>
-        <Text>Home Screen</Text>
-
-        
-
+      <View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}> 
         {/* Header */}
         <View style={styles.header}>
           <View style={styles.headerLeft}>
             <Ionicons name="flash" size={28} color="#FF6B35" />
             <View style={styles.locationContainer}>
-              <Text style={styles.locationLabel}>Current location</Text>
+              <Link href="/maps" asChild>
+            <TouchableOpacity style={styles.mapPreview}>
+              <Text style={styles.mapPreviewText}>Open Map</Text>
+            </TouchableOpacity>
+          </Link>
               <View style={styles.locationRow}>
                 <Ionicons name="location" size={16} color="#333" />
-                <Text style={styles.locationText}>
-                  4th Mound road, California
-                </Text>
               </View>
             </View>
           </View>
@@ -132,18 +129,14 @@ export default function Home() {
           showsVerticalScrollIndicator={false}
           contentContainerStyle={styles.scrollContent}
         >
-          <Link href="/maps" asChild>
-            <TouchableOpacity activeOpacity={0.9}>
-              <Maps />
-            </TouchableOpacity>
-          </Link>
+          
 
           {/* Greeting */}
           <Text style={styles.greeting}>Hello, User</Text>
 
           {/* Weather Card */}
           <Weather />
-          
+
           {/* Scam Safe Button */}
           <TouchableOpacity style={styles.scamSafeButton}>
             <Text style={styles.scamSafeText}>Scam Safe</Text>
