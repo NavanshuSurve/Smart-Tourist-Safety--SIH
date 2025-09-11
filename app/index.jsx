@@ -1,7 +1,8 @@
 import React, { useState } from "react";
 import { Link } from "expo-router";
 import Weather from "./weather";
-import Maps from "./maps";
+import SOSButton from "./SOSButton";
+
 import {
   StyleSheet,
   Text,
@@ -99,17 +100,17 @@ export default function Home() {
 
   return (
     <>
-      <View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}> 
+      <View style={{ flex: 1, justifyContent: "center", alignItems: "center" }}>
         {/* Header */}
         <View style={styles.header}>
           <View style={styles.headerLeft}>
             <Ionicons name="flash" size={28} color="#FF6B35" />
             <View style={styles.locationContainer}>
               <Link href="/maps" asChild>
-            <TouchableOpacity style={styles.mapPreview}>
-              <Text style={styles.mapPreviewText}>Open Map</Text>
-            </TouchableOpacity>
-          </Link>
+                <TouchableOpacity style={styles.mapPreview}>
+                  <Text style={styles.mapPreviewText}>Open Map</Text>
+                </TouchableOpacity>
+              </Link>
               <View style={styles.locationRow}>
                 <Ionicons name="location" size={16} color="#333" />
               </View>
@@ -129,8 +130,6 @@ export default function Home() {
           showsVerticalScrollIndicator={false}
           contentContainerStyle={styles.scrollContent}
         >
-          
-
           {/* Greeting */}
           <Text style={styles.greeting}>Hello, User</Text>
 
@@ -144,15 +143,7 @@ export default function Home() {
 
           {/* SOS Button */}
           <View style={styles.sosContainer}>
-            <Pressable
-              style={[styles.sosButton, sosPressed && styles.sosButtonPressed]}
-              onPress={handleSosPress}
-              onPressIn={() => setSosPressed(true)}
-              onPressOut={() => setSosPressed(false)}
-            >
-              <Text style={styles.sosText}>SOS</Text>
-              <Text style={styles.sosSubtext}>Press 3 second</Text>
-            </Pressable>
+            <SOSButton />
           </View>
 
           {/* Emergency Types */}
